@@ -1,0 +1,166 @@
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--gray-400);
+  margin-bottom: 18px;
+  font-weight: 500;
+  transition: color var(--transition);
+}
+.backLink:hover { color: var(--primary); }
+
+.profileHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  background: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--white);
+  flex-shrink: 0;
+  border: 3px solid var(--primary-light);
+}
+
+.profileInfo { flex: 1; }
+
+.profileName {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--gray-900);
+  margin-bottom: 3px;
+}
+
+.profileMeta {
+  font-size: 12px;
+  color: var(--gray-500);
+  margin-bottom: 10px;
+}
+
+.profileTags { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+
+.tipoBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  background: var(--accent-light);
+  border: 1.5px solid var(--accent-border);
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.profileActions { display: flex; gap: 8px; flex-shrink: 0; flex-wrap: wrap; align-items: flex-start; }
+
+.gridLayout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.section { padding: 18px 20px; }
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.infoItem {}
+.infoLabel {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--gray-400);
+  margin-bottom: 2px;
+}
+.infoValue { font-size: 13px; color: var(--gray-800); font-weight: 500; }
+
+.docList { display: flex; flex-direction: column; gap: 8px; }
+
+.docItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  transition: border-color var(--transition);
+}
+.docItem:hover { border-color: var(--gray-300); }
+
+.docIcon { font-size: 16px; }
+.docInfo { flex: 1; min-width: 0; }
+.docName { font-size: 13px; font-weight: 600; color: var(--gray-800); }
+.docDate { font-size: 11px; color: var(--gray-400); margin-top: 1px; }
+.docActions { display: flex; gap: 6px; }
+
+.horasMeter { margin-top: 8px; }
+.horasBar {
+  height: 10px;
+  background: var(--gray-100);
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 5px;
+  border: 1px solid var(--gray-200);
+}
+.horasFill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 5px;
+  transition: width 0.6s;
+}
+.horasLabel { font-size: 11px; color: var(--gray-500); text-align: right; }
+
+.observacionForm { display: flex; flex-direction: column; gap: 10px; }
+.observacionList { display: flex; flex-direction: column; gap: 10px; margin-top: 16px; }
+
+.observacionItem {
+  padding: 12px 14px;
+  background: var(--gray-50);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--accent);
+  border: 1px solid var(--gray-200);
+  border-left-width: 3px;
+  border-left-color: var(--accent);
+}
+.obsText { font-size: 13px; color: var(--gray-700); margin-bottom: 5px; }
+.obsMeta { font-size: 11px; color: var(--gray-400); }
+
+.convenioBox {
+  padding: 14px;
+  background: var(--accent-light);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent-border);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.convenioBoxIcon { font-size: 22px; margin-top: 2px; }
+.convenioBoxName { font-size: 14px; font-weight: 700; color: var(--primary); margin-bottom: 3px; }
+.convenioBoxMeta { font-size: 12px; color: var(--gray-600); margin-top: 2px; }
+
+.noConvenio {
+  padding: 14px;
+  background: var(--warning-light);
+  border-radius: var(--radius-sm);
+  border: 1px solid #fcd34d;
+  font-size: 13px;
+  color: var(--warning);
+  font-weight: 600;
+}

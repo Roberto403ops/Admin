@@ -1,0 +1,106 @@
+.layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.formSection { padding: 22px; }
+.previewSection { padding: 22px; }
+
+/* Preview box — simula hoja de papel */
+.previewBox {
+  background: var(--white);
+  border: 1.5px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  min-height: 560px;
+  padding: 44px 48px;
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--gray-800);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.previewBox.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--gray-300);
+}
+
+.letterHeader { text-align: center; margin-bottom: 28px; }
+
+.letterInst {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.letterSub { font-size: 11px; color: var(--gray-500); }
+
+.letterDivider {
+  border: none;
+  border-top: 2px solid var(--primary);
+  margin: 12px auto;
+  width: 60px;
+}
+
+.letterTitle {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  margin: 22px 0;
+  color: var(--gray-900);
+}
+
+.letterBody p { margin-bottom: 14px; text-align: justify; }
+
+.letterFirma { margin-top: 56px; text-align: center; }
+.letterFirmaLine { border-top: 1px solid var(--gray-500); width: 220px; margin: 0 auto 8px; }
+.letterFirmaNombre { font-weight: 700; color: var(--gray-800); font-size: 13px; }
+.letterFirmaCargo  { font-size: 11px; color: var(--gray-500); margin-top: 2px; }
+
+.letterFolio {
+  font-size: 10px;
+  color: var(--gray-400);
+  text-align: right;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.previewActions { display: flex; gap: 10px; margin-top: 18px; }
+
+/* Historial */
+.historyList { margin-top: 16px; display: flex; flex-direction: column; gap: 8px; }
+
+.historyItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--gray-50);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--gray-200);
+  transition: border-color var(--transition);
+}
+.historyItem:hover { border-color: var(--gray-300); }
+.historyIcon { font-size: 20px; }
+.historyInfo { flex: 1; min-width: 0; }
+.historyName { font-size: 13px; font-weight: 600; color: var(--gray-800); }
+.historyMeta { font-size: 11px; color: var(--gray-400); margin-top: 1px; }
+
+/* Alumno seleccionado preview */
+.alumnoPreview {
+  background: var(--accent-light);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  margin-bottom: 16px;
+}
